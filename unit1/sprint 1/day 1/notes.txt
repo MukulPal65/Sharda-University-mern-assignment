@@ -1,0 +1,304 @@
+
+C:\Users\HP i5 8rth>dir
+ Volume in drive C has no label.
+ Volume Serial Number is 7869-130F
+
+ Directory of C:\Users\HP i5 8rth
+
+04-06-2026  09:07    <DIR>          .
+01-06-2026  21:51    <DIR>          ..
+04-06-2026  09:07    <DIR>          .antigravity-ide
+04-06-2026  09:07    <DIR>          .gemini
+01-06-2026  22:47    <DIR>          Contacts
+31-05-2026  18:08    <DIR>          Documents
+04-06-2026  12:29    <DIR>          Downloads
+01-06-2026  22:47    <DIR>          Favorites
+01-06-2026  22:47    <DIR>          Links
+01-06-2026  22:47    <DIR>          Music
+04-06-2026  10:37    <DIR>          OneDrive
+01-06-2026  22:47    <DIR>          Saved Games
+01-06-2026  22:47    <DIR>          Searches
+01-06-2026  22:47    <DIR>          Videos
+               0 File(s)              0 bytes
+              14 Dir(s)  41,608,044,544 bytes free
+
+C:\Users\HP i5 8rth>cd Music
+
+C:\Users\HP i5 8rth\Music>dir
+ Volume in drive C has no label.
+ Volume Serial Number is 7869-130F
+
+ Directory of C:\Users\HP i5 8rth\Music
+
+01-06-2026  22:47    <DIR>          .
+04-06-2026  09:07    <DIR>          ..
+               0 File(s)              0 bytes
+               2 Dir(s)  41,569,525,760 bytes free
+
+C:\Users\HP i5 8rth\Music>cd ..
+
+C:\Users\HP i5 8rth>cd Downloads
+
+C:\Users\HP i5 8rth\Downloads>DIR
+ Volume in drive C has no label.
+ Volume Serial Number is 7869-130F
+
+ Directory of C:\Users\HP i5 8rth\Downloads
+
+04-06-2026  12:29    <DIR>          .
+04-06-2026  09:07    <DIR>          ..
+04-06-2026  02:24       228,699,760 Antigravity IDE.exe
+31-05-2026  18:19       143,784,536 Antigravity-x64.exe
+31-05-2026  18:10        11,698,616 ChromeSetup (1).exe
+28-08-2025  19:19        11,065,272 ChromeSetup.exe
+31-05-2026  18:13               610 debug.log
+04-06-2026  12:29        12,170,168 HPSupportSolutionsFramework-13.0.1.131.exe
+31-05-2026  20:14             4,608 Microsoft.Services.Store.winmd
+31-05-2026  20:14         1,294,912 WhatsApp Installer.exe
+               8 File(s)    408,718,482 bytes
+               2 Dir(s)  41,708,105,728 bytes free
+
+C:\Users\HP i5 8rth\Downloads>CD .
+
+C:\Users\HP i5 8rth\Downloads>cd..
+
+C:\Users\HP i5 8rth>cd downloads
+
+C:\Users\HP i5 8rth\Downloads>cd mukul
+
+C:\Users\HP i5 8rth\Downloads\mukul>cd ../..
+
+C:\Users\HP i5 8rth>cd Doenloads/mukul
+The system cannot find the path specified.
+
+C:\Users\HP i5 8rth>cd downloads/mukul
+
+C:\Users\HP i5 8rth\Downloads\mukul>mkdir
+The syntax of the command is incorrect.
+
+C:\Users\HP i5 8rth\Downloads\mukul>mkdir ajink
+
+C:\Users\HP i5 8rth\Downloads\mukul>dir
+ Volume in drive C has no label.
+ Volume Serial Number is 7869-130F
+
+ Directory of C:\Users\HP i5 8rth\Downloads\mukul
+
+04-06-2026  14:20    <DIR>          .
+04-06-2026  13:23    <DIR>          ..
+04-06-2026  14:20    <DIR>          ajink
+               0 File(s)              0 bytes
+               3 Dir(s)  41,721,143,296 bytes free
+
+C:\Users\HP i5 8rth\Downloads\mukul>mkdir abhay nox
+
+C:\Users\HP i5 8rth\Downloads\mukul>dir
+ Volume in drive C has no label.
+ Volume Serial Number is 7869-130F
+
+ Directory of C:\Users\HP i5 8rth\Downloads\mukul
+
+04-06-2026  14:21    <DIR>          .
+04-06-2026  13:23    <DIR>          ..
+04-06-2026  14:21    <DIR>          abhay
+04-06-2026  14:20    <DIR>          ajink
+04-06-2026  14:21    <DIR>          nox
+               0 File(s)              0 bytes
+               5 Dir(s)  41,720,123,392 bytes free
+
+C:\Users\HP i5 8rth\Downloads\mukul>cd nox
+
+C:\Users\HP i5 8rth\Downloads\mukul\nox>cd ..
+
+C:\Users\HP i5 8rth\Downloads\mukul>cd ../..
+
+C:\Users\HP i5 8rth>cd Downloads
+
+C:\Users\HP i5 8rth\Downloads>cd mukul
+
+C:\Users\HP i5 8rth\Downloads\mukul>cd nox
+
+C:\Users\HP i5 8rth\Downloads\mukul\nox>cd ../..
+
+C:\Users\HP i5 8rth\Downloads>cd mukul
+
+C:\Users\HP i5 8rth\Downloads\mukul>cd ../../..
+
+C:\Users>cd HP i5 8rth
+
+C:\Users\HP i5 8rth>cd downloads
+
+C:\Users\HP i5 8rth\Downloads>cd mukul
+
+C:\Users\HP i5 8rth\Downloads\mukul>cd nx
+The system cannot find the path specified.
+
+C:\Users\HP i5 8rth\Downloads\mukul>cd nox
+
+C:\Users\HP i5 8rth\Downloads\mukul\nox>dir
+ Volume in drive C has no label.
+ Volume Serial Number is 7869-130F
+
+ Directory of C:\Users\HP i5 8rth\Downloads\mukul\nox
+
+04-06-2026  14:21    <DIR>          .
+04-06-2026  14:21    <DIR>          ..
+               0 File(s)              0 bytes
+               2 Dir(s)  41,712,910,336 bytes free
+
+C:\Users\HP i5 8rth\Downloads\mukul\nox>echo welcome to sua
+welcome to sua
+
+C:\Users\HP i5 8rth\Downloads\mukul\nox>echo welcome >>notes.txt
+
+C:\Users\HP i5 8rth\Downloads\mukul\nox>dir
+ Volume in drive C has no label.
+ Volume Serial Number is 7869-130F
+
+ Directory of C:\Users\HP i5 8rth\Downloads\mukul\nox
+
+04-06-2026  14:29    <DIR>          .
+04-06-2026  14:21    <DIR>          ..
+04-06-2026  14:29                10 notes.txt
+               1 File(s)             10 bytes
+               2 Dir(s)  41,714,348,032 bytes free
+
+C:\Users\HP i5 8rth\Downloads\mukul\nox>note.txt
+'note.txt' is not recognized as an internal or external command,
+operable program or batch file.
+
+C:\Users\HP i5 8rth\Downloads\mukul\nox>notes.text
+'notes.text' is not recognized as an internal or external command,
+operable program or batch file.
+
+C:\Users\HP i5 8rth\Downloads\mukul\nox>notepad notes.txt
+
+C:\Users\HP i5 8rth\Downloads\mukul\nox>del note.txt
+Could Not Find C:\Users\HP i5 8rth\Downloads\mukul\nox\note.txt
+
+C:\Users\HP i5 8rth\Downloads\mukul\nox>dir
+ Volume in drive C has no label.
+ Volume Serial Number is 7869-130F
+
+ Directory of C:\Users\HP i5 8rth\Downloads\mukul\nox
+
+04-06-2026  14:29    <DIR>          .
+04-06-2026  14:21    <DIR>          ..
+04-06-2026  14:29                10 notes.txt
+               1 File(s)             10 bytes
+               2 Dir(s)  41,711,534,080 bytes free
+
+C:\Users\HP i5 8rth\Downloads\mukul\nox>del notes.txt
+
+C:\Users\HP i5 8rth\Downloads\mukul\nox>dir
+ Volume in drive C has no label.
+ Volume Serial Number is 7869-130F
+
+ Directory of C:\Users\HP i5 8rth\Downloads\mukul\nox
+
+04-06-2026  14:38    <DIR>          .
+04-06-2026  14:21    <DIR>          ..
+               0 File(s)              0 bytes
+               2 Dir(s)  41,711,595,520 bytes free
+
+C:\Users\HP i5 8rth\Downloads\mukul\nox>rmdir nox
+The system cannot find the file specified.
+
+C:\Users\HP i5 8rth\Downloads\mukul\nox>cd ..
+
+C:\Users\HP i5 8rth\Downloads\mukul>rmdir nox
+
+C:\Users\HP i5 8rth\Downloads\mukul>dir
+ Volume in drive C has no label.
+ Volume Serial Number is 7869-130F
+
+ Directory of C:\Users\HP i5 8rth\Downloads\mukul
+
+04-06-2026  14:40    <DIR>          .
+04-06-2026  13:23    <DIR>          ..
+04-06-2026  14:21    <DIR>          abhay
+04-06-2026  14:20    <DIR>          ajink
+               0 File(s)              0 bytes
+               4 Dir(s)  41,709,064,192 bytes free
+
+C:\Users\HP i5 8rth\Downloads\mukul>cd abhay
+
+C:\Users\HP i5 8rth\Downloads\mukul\abhay>echo welcome >>notes.txt
+
+C:\Users\HP i5 8rth\Downloads\mukul\abhay>cd ..
+
+C:\Users\HP i5 8rth\Downloads\mukul>rmdir /s abhay
+abhay, Are you sure (Y/N)? n
+
+C:\Users\HP i5 8rth\Downloads\mukul>rmdir /s /q abhay
+
+C:\Users\HP i5 8rth\Downloads\mukul>dir
+ Volume in drive C has no label.
+ Volume Serial Number is 7869-130F
+
+ Directory of C:\Users\HP i5 8rth\Downloads\mukul
+
+04-06-2026  14:46    <DIR>          .
+04-06-2026  13:23    <DIR>          ..
+04-06-2026  14:20    <DIR>          ajink
+               0 File(s)              0 bytes
+               3 Dir(s)  41,706,704,896 bytes free
+
+C:\Users\HP i5 8rth\Downloads\mukul>color 0A
+
+C:\Users\HP i5 8rth\Downloads\mukul>CD ajink
+
+C:\Users\HP i5 8rth\Downloads\mukul\ajink>mkdir nox
+
+C:\Users\HP i5 8rth\Downloads\mukul\ajink>cd ..
+
+C:\Users\HP i5 8rth\Downloads\mukul>rmdir /s /q ajink
+
+C:\Users\HP i5 8rth\Downloads\mukul>dir
+ Volume in drive C has no label.
+ Volume Serial Number is 7869-130F
+
+ Directory of C:\Users\HP i5 8rth\Downloads\mukul
+
+04-06-2026  14:56    <DIR>          .
+04-06-2026  13:23    <DIR>          ..
+               0 File(s)              0 bytes
+               2 Dir(s)  41,694,466,048 bytes free
+
+C:\Users\HP i5 8rth\Downloads\mukul>cd /
+
+C:\>D:
+
+D:\>mkdir "Sharda University mern assignment"
+
+D:\>cd Sharda University mern assignment
+
+D:\Sharda University mern assignment>mkdir unit1
+
+D:\Sharda University mern assignment>cd unit1
+
+D:\Sharda University mern assignment\unit1>mkdir "sprint 1"
+
+D:\Sharda University mern assignment\unit1>cd sprint 1
+
+D:\Sharda University mern assignment\unit1\sprint 1>mkdir "day 1"
+
+D:\Sharda University mern assignment\unit1\sprint 1>cd day 1
+
+D:\Sharda University mern assignment\unit1\sprint 1\day 1>echo >>notes.txt
+
+D:\Sharda University mern assignment\unit1\sprint 1\day 1>dir
+ Volume in drive D is New Volume
+ Volume Serial Number is 6ED2-ECEA
+
+ Directory of D:\Sharda University mern assignment\unit1\sprint 1\day 1
+
+04-06-2026  15:13    <DIR>          .
+04-06-2026  15:13    <DIR>          ..
+04-06-2026  15:13                13 notes.txt
+               1 File(s)             13 bytes
+               2 Dir(s)  151,098,994,688 bytes free
+
+D:\Sharda University mern assignment\unit1\sprint 1\day 1>notes.txt
+
+D:\Sharda University mern assignment\unit1\sprint 1\day 1>
